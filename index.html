@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Mario - Gra platformowa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Pasek z informacjami: punkty i serca -->
+    <div id="hud">
+        <span id="score">⭐ 0</span>
+        <span id="level">Poziom: 1</span>
+        <span id="hearts">❤️❤️❤️❤️❤️</span>
+    </div>
+
+    <!-- Plansza gry -->
+    <canvas id="game" width="800" height="500"></canvas>
+
+    <!-- Ekran Game Over -->
+    <div id="gameover">
+        <h1>GAME OVER</h1>
+        <p>Zdobyłeś <span id="final-score">0</span> punktów!</p>
+        <p class="level-info">Dotarłeś do poziomu <span id="final-level">1</span></p>
+        <button onclick="restartGame()">Zagraj ponownie</button>
+    </div>
+
+    <!-- Ekran startu -->
+    <div id="startscreen">
+        <h1>🧑‍🌾 FARMER MARIO 🧟</h1>
+        <p>Zbieraj diamenty, pokonuj zombie!</p>
+        <div class="controls-info">
+            <span>⬅️➡️ Ruch</span>
+            <span>⬆️ / Spacja = Skok</span>
+        </div>
+        <button onclick="startGame()">START</button>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

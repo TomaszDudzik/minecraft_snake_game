@@ -1,0 +1,125 @@
+/* === FARMER MARIO - STYLE === */
+
+body {
+    background: #0f0f23;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    overflow: hidden;
+}
+
+/* --- HUD (punkty, poziom, serca) --- */
+#hud {
+    display: flex;
+    justify-content: space-between;
+    width: 800px;
+    padding: 10px 20px;
+    background: linear-gradient(to right, #1a1a3e, #2a1a3e);
+    border-radius: 12px 12px 0 0;
+    box-sizing: border-box;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#score { color: #f1c40f; }
+#level { color: #3498db; }
+#hearts { color: #e74c3c; letter-spacing: 2px; }
+
+/* --- Canvas --- */
+#game {
+    border: 3px solid #2c3e50;
+    border-radius: 0 0 12px 12px;
+    display: block;
+}
+
+/* --- Ekran startowy --- */
+#startscreen {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 20;
+}
+
+#startscreen h1 {
+    font-size: 52px;
+    margin-bottom: 10px;
+    text-shadow: 3px 3px 8px rgba(52, 152, 219, 0.5);
+}
+
+#startscreen p {
+    font-size: 22px;
+    color: #bbb;
+    margin-bottom: 25px;
+}
+
+.controls-info {
+    display: flex;
+    gap: 30px;
+    font-size: 18px;
+    color: #f1c40f;
+    margin-bottom: 30px;
+}
+
+#startscreen button,
+#gameover button {
+    padding: 15px 50px;
+    font-size: 24px;
+    background: linear-gradient(to bottom, #27ae60, #1e8449);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.15s, background 0.2s;
+    box-shadow: 0 4px 15px rgba(39, 174, 96, 0.4);
+}
+
+#startscreen button:hover,
+#gameover button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(to bottom, #2ecc71, #27ae60);
+}
+
+/* --- Ekran Game Over --- */
+#gameover {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.88);
+    color: white;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+#gameover h1 {
+    font-size: 64px;
+    color: #e74c3c;
+    margin-bottom: 10px;
+    text-shadow: 3px 3px 8px rgba(0,0,0,0.6);
+}
+
+#gameover p {
+    font-size: 28px;
+    color: #f1c40f;
+    margin-bottom: 5px;
+}
+
+.level-info {
+    font-size: 20px !important;
+    color: #3498db !important;
+    margin-bottom: 30px !important;
+}
